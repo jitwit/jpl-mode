@@ -984,7 +984,8 @@
        (info
          (url "https://code.jsoftware.com/wiki/Vocabulary/ddot")
          (description "Derivative")))
-    (J (Conjunction "D.") (monad-rank "mu")
+    (J (Conjunction "D.")
+       (monad-rank "mu")
        (info
          (url "https://code.jsoftware.com/wiki/Vocabulary/dcapdot")
          (description "Derivative"))
@@ -998,17 +999,35 @@
          (rank "mu mu")
          (url "https://code.jsoftware.com/wiki/Vocabulary/dcapco")
          (description "Secant Slope")))
-    (J (Verb "e.")
+    (J (Conjunction "t.")
+       (monad-rank "_")
+       (info
+        (valence dyad)
+        (rank "_ _")
+        (url "https://code.jsoftware.com/wiki/Vocabulary/tdot")
+        (description "Run as task")))
+    (J (Verb "T.")
        (info
          (valence monad)
          (rank "_")
-         (url "https://code.jsoftware.com/wiki/Vocabulary/edot")
-         (description "Raze In"))
+         (url "https://code.jsoftware.com/wiki/Vocabulary/tcapdot")
+         (description "Set debug thread"))
        (info
          (valence dyad)
          (rank "_ _")
-         (url "https://code.jsoftware.com/wiki/Vocabulary/edot#dyadic")
-         (description "Member (In)")))
+         (url "https://code.jsoftware.com/wiki/Vocabulary/tcapdot#dyadic")
+         (description "Threads/tasks")))
+    (J (Verb "e.")
+       (info
+        (valence monad)
+        (rank "_")
+        (url "https://code.jsoftware.com/wiki/Vocabulary/edot")
+        (description "Raze In"))
+       (info
+        (valence dyad)
+        (rank "_ _")
+        (url "https://code.jsoftware.com/wiki/Vocabulary/edot#dyadic")
+        (description "Member (In)")))
     (J (Verb "E.")
        (info
          (valence dyad)
@@ -1216,6 +1235,18 @@
          (rank "_ _")
          (url "https://code.jsoftware.com/wiki/Vocabulary/uco")
          (description "Unicode")))
+    (J (Verb "u.")
+       (info
+        (valence monad)
+        (rank "_")
+        (url "https://code.jsoftware.com/wiki/Vocabulary/udot")
+        (description "u executed in caller's context")))
+    (J (Verb "v.")
+       (info
+        (valence monad)
+        (rank "_")
+        (url "https://code.jsoftware.com/wiki/Vocabulary/udot")
+        (description "v executed in caller's context")))
     (J (Verb "x:")
        (info
          (valence monad)
