@@ -244,7 +244,7 @@
       (1 j-is-face)
       (2 j-copula-face))
      (,(rx (submatch-n 1 (or "for_" "goto_" "label_"))
-	   (submatch-n 2 (+ alpha))
+	   (submatch-n 2 (seq alpha (* (or alphanumeric "_"))))
 	   (submatch-n 3 "."))
       (1 j-control-face)
       (2 j-is-face)
